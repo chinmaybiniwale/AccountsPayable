@@ -1,0 +1,879 @@
+WEBVTT
+
+673f8a59-2786-4069-8c63-a70a69a41d7b-0
+00:00:00.480 --> 00:00:04.174
+Welcome to the ESOAP Agents platform,
+Rich products,
+
+673f8a59-2786-4069-8c63-a70a69a41d7b-1
+00:00:04.174 --> 00:00:07.520
+intelligent accounts payable automation
+system.
+
+18b76777-b74f-4f7d-9807-e6dedd4c420f-0
+00:00:07.960 --> 00:00:11.237
+Today I'll walk you through the AP
+Processor tab,
+
+18b76777-b74f-4f7d-9807-e6dedd4c420f-1
+00:00:11.237 --> 00:00:14.579
+the central command centre where our APT
+monitors,
+
+18b76777-b74f-4f7d-9807-e6dedd4c420f-2
+00:00:14.579 --> 00:00:18.840
+tracks and processes every incoming
+invoice e-mail in real time.
+
+44ce877e-b488-4abb-9814-3a61b9a6ac2f-0
+00:00:19.280 --> 00:00:23.355
+At the very top of the screen,
+you'll notice the live indicator showing
+
+44ce877e-b488-4abb-9814-3a61b9a6ac2f-1
+00:00:23.355 --> 00:00:25.280
+the system is continuously synced.
+
+253602fd-4ba5-4f34-8141-b28f6ee4495b-0
+00:00:25.680 --> 00:00:29.291
+The AP processor view auto refreshes
+every 30 seconds,
+
+253602fd-4ba5-4f34-8141-b28f6ee4495b-1
+00:00:29.291 --> 00:00:32.640
+so your team is always looking at the
+latest data.
+
+51ed2024-9c1c-4a76-9c65-ee43ada48c20-0
+00:00:33.080 --> 00:00:35.680
+No manual page reloads needed.
+
+192845d5-a882-4819-86af-7e2f8b6e8141-0
+00:00:36.040 --> 00:00:41.320
+Here we see all incoming AP emails
+displayed in a clean, sortable table.
+
+5830098b-f39d-452b-a3a0-71282e71d42d-0
+00:00:41.720 --> 00:00:46.320
+Each row represents one e-mail that
+arrived in our AP mailbox.
+
+0ea7a655-fbfb-466d-a98f-043ed1a56c56-0
+00:00:46.720 --> 00:00:49.985
+You can immediately see the sender name
+and e-mail address,
+
+0ea7a655-fbfb-466d-a98f-043ed1a56c56-1
+00:00:49.985 --> 00:00:53.578
+the e-mail subject line,
+the number of attachments and their file
+
+0ea7a655-fbfb-466d-a98f-043ed1a56c56-2
+00:00:53.578 --> 00:00:56.789
+names, the category,
+the date and time received in Eastern
+
+0ea7a655-fbfb-466d-a98f-043ed1a56c56-3
+00:00:56.789 --> 00:01:00.600
+Time and the current processing status
+shown as a colour coded badge.
+
+f61769e5-a589-4927-a14f-52eca02b3ef7-0
+00:01:01.040 --> 00:01:04.240
+The toolbar provides powerful search and
+filtering.
+
+3c67607f-375d-43e6-809a-1ef96cb176d8-0
+00:01:04.680 --> 00:01:09.502
+You can search across sender names,
+subject lines, invoice numbers,
+
+3c67607f-375d-43e6-809a-1ef96cb176d8-1
+00:01:09.502 --> 00:01:13.120
+PO numbers and vendor names all in one
+search box.
+
+faf8d07c-acf9-4666-ad49-f2a2813cf47e-0
+00:01:13.520 --> 00:01:17.712
+The Status Philtre drop down lets you
+drill into specific pipeline stages,
+
+faf8d07c-acf9-4666-ad49-f2a2813cf47e-1
+00:01:17.712 --> 00:01:21.960
+and the Date Range picker lets you narrow
+results to a specific time frame.
+
+9da19332-c2fa-4b08-86e5-f0c9664347d6-0
+00:01:22.360 --> 00:01:25.632
+Combined together,
+these philtres make it easy to find
+
+9da19332-c2fa-4b08-86e5-f0c9664347d6-1
+00:01:25.632 --> 00:01:29.560
+exactly what you're looking for,
+even across thousands of emails.
+
+5fb95c90-ee77-4378-b01c-49265dd8f279-0
+00:01:29.960 --> 00:01:34.440
+Now let me click on an e-mail to open the
+Processing Pipeline view.
+
+c5f1c6ea-75ca-4aaa-9e30-5a832e844e58-0
+00:01:34.840 --> 00:01:38.680
+This is where the real power of the
+system becomes visible.
+
+eee14c61-0858-4b0f-a769-0b6ef9a08495-0
+00:01:39.120 --> 00:01:44.290
+At the top you see our end to end
+Processing pipeline divided into two
+
+eee14c61-0858-4b0f-a769-0b6ef9a08495-1
+00:01:44.290 --> 00:01:44.800
+phases.
+
+d4880827-3dd7-4ac4-89bd-1d230e4fb9a0-0
+00:01:45.240 --> 00:01:50.200
+The first phase is the e-mail pipeline
+and the second is the processing pipeline.
+
+b1d8624c-ea74-4f56-b647-9c3ba807876c-0
+00:01:50.560 --> 00:01:52.720
+Let me walk you through each step.
+
+eb82da16-0313-410c-8e6e-e2a2b9593459-0
+00:01:53.160 --> 00:01:55.480
+Step one is e-mail intake.
+
+e2128f36-a09e-43a3-acd5-99fb9a3caaa8-0
+00:01:55.880 --> 00:01:59.800
+This is where the e-mail arrives and is
+ingested into the system.
+
+39c15488-67fa-46ae-ae90-b0395fa9d1a3-0
+00:02:00.200 --> 00:02:03.073
+The system captures the sender,
+recipients,
+
+39c15488-67fa-46ae-ae90-b0395fa9d1a3-1
+00:02:03.073 --> 00:02:06.600
+received timestamp and all attachments
+automatically.
+
+da0d3cb3-0df5-4d98-bdd8-bae52fa99dfb-0
+00:02:07.000 --> 00:02:09.200
+Step 2 is classification.
+
+8ab3c754-cf14-410b-80d3-c86948fa8092-0
+00:02:09.600 --> 00:02:14.828
+Our AI agent categorises the e-mail as an
+invoice, PO invoice, receipt,
+
+8ab3c754-cf14-410b-80d3-c86948fa8092-1
+00:02:14.828 --> 00:02:19.040
+credit note or other type,
+along with a confidence score.
+
+cbb40d12-e574-425b-9591-c7ab04922833-0
+00:02:19.440 --> 00:02:23.902
+If the confidence is below 70%,
+you'll see an amber warning on the e-mail
+
+cbb40d12-e574-425b-9591-c7ab04922833-1
+00:02:23.902 --> 00:02:27.400
+row alerting the team that a manual
+review may be needed.
+
+bb0f9dfb-c192-42c4-8604-4eab71101174-0
+00:02:27.760 --> 00:02:29.760
+Step 3 is extraction.
+
+613ff5f3-62f4-4584-8514-8867aaefd5fe-0
+00:02:30.160 --> 00:02:34.809
+The AI reads the PDF attachments and
+extracts all invoice fields,
+
+613ff5f3-62f4-4584-8514-8867aaefd5fe-1
+00:02:34.809 --> 00:02:38.754
+invoice number, PO number, vendor name,
+amounts, dates,
+
+613ff5f3-62f4-4584-8514-8867aaefd5fe-2
+00:02:38.754 --> 00:02:42.840
+and currency along with an overall
+confidence percentage.
+
+c72991b6-9bb5-4628-a4cc-b0db154b8f5b-0
+00:02:43.240 --> 00:02:45.520
+Step 4 is the duplication.
+
+cc141716-8bd7-4c47-b40d-4cae9d89aee1-0
+00:02:45.920 --> 00:02:50.420
+The system cheques if this invoice has
+been seen before using exact match,
+
+cc141716-8bd7-4c47-b40d-4cae9d89aee1-1
+00:02:50.420 --> 00:02:53.420
+fuzzy match,
+and fingerprint detection to prevent
+
+cc141716-8bd7-4c47-b40d-4cae9d89aee1-2
+00:02:53.420 --> 00:02:54.560
+duplicate payments.
+
+4ddfde76-254d-4c64-868e-58330829053f-0
+00:02:54.960 --> 00:02:57.120
+Step 5 is validation.
+
+5714bf76-54c6-4b69-8006-a2ed26d9978d-0
+00:02:57.520 --> 00:03:02.300
+This step runs data quality cheques on
+the extracted fields and breaks down each
+
+5714bf76-54c6-4b69-8006-a2ed26d9978d-1
+00:03:02.300 --> 00:03:05.901
+check that passed, warned,
+or failed so you know exactly why
+
+5714bf76-54c6-4b69-8006-a2ed26d9978d-2
+00:03:05.901 --> 00:03:07.200
+something was flagged.
+
+ca2c8e8c-f396-4356-9763-55bd98fae75e-0
+00:03:07.640 --> 00:03:13.315
+Now here's where the pipeline splits
+based on the invoice type for PO invoices,
+
+ca2c8e8c-f396-4356-9763-55bd98fae75e-1
+00:03:13.315 --> 00:03:17.360
+a powerful additional step kicks in the
+three-way match.
+
+98e2a5db-6621-4a96-8ef3-8fa1d2a27ace-0
+00:03:17.800 --> 00:03:23.389
+The three-way Match engine queries live
+SAP data through Databricks Unity
+
+98e2a5db-6621-4a96-8ef3-8fa1d2a27ace-1
+00:03:23.389 --> 00:03:29.280
+catalogue, pulling PO headers, line items,
+and goods receipt history from the
+
+98e2a5db-6621-4a96-8ef3-8fa1d2a27ace-2
+00:03:29.280 --> 00:03:31.319
+EKKOEKPO&amp;E KB E tables.
+
+62fca819-8e78-4d50-8ea9-c80b663d6a51-0
+00:03:31.680 --> 00:03:35.561
+For each invoice line,
+it verifies the PO is valid and active,
+
+62fca819-8e78-4d50-8ea9-c80b663d6a51-1
+00:03:35.561 --> 00:03:39.257
+confirms currencies,
+match cheques that goods receipts have
+
+62fca819-8e78-4d50-8ea9-c80b663d6a51-2
+00:03:39.257 --> 00:03:42.276
+been posted, and validates that quantity,
+price,
+
+62fca819-8e78-4d50-8ea9-c80b663d6a51-3
+00:03:42.276 --> 00:03:45.480
+and amount all fall within configurable
+tolerances.
+
+41337eb5-c369-42de-bb15-c616c6803436-0
+00:03:45.880 --> 00:03:49.931
+The system also detects accessorial
+charges like freight and drayage,
+
+41337eb5-c369-42de-bb15-c616c6803436-1
+00:03:49.931 --> 00:03:54.040
+flagging them separately since they don't
+have corresponding PO lines.
+
+34069337-23d7-46d7-8a9c-fe457afb50c6-0
+00:03:54.440 --> 00:03:58.188
+If all cheques pass,
+the invoice is automatically marked as
+
+34069337-23d7-46d7-8a9c-fe457afb50c6-1
+00:03:58.188 --> 00:04:01.000
+matched and staged directly for SAP
+posting.
+
+8998ffa9-a445-44ff-8e9b-ffb53b181586-0
+00:04:01.280 --> 00:04:02.560
+Completely touchless.
+
+459f4ea8-aa0a-418f-87dc-84912cb8baf6-0
+00:04:03.000 --> 00:04:07.601
+You'll see the routing and approval steps
+in the pipeline marked as skipped because
+
+459f4ea8-aa0a-418f-87dc-84912cb8baf6-1
+00:04:07.601 --> 00:04:10.560
+the three-way match has already verified
+the invoice.
+
+4cbb7cb9-5192-4e11-a4d2-ffe66de649b0-0
+00:04:11.000 --> 00:04:14.466
+If any check fails,
+the invoice gets a three-way match failed
+
+4cbb7cb9-5192-4e11-a4d2-ffe66de649b0-1
+00:04:14.466 --> 00:04:18.939
+badge in red and is routed to the needs
+review queue where an administrator can
+
+4cbb7cb9-5192-4e11-a4d2-ffe66de649b0-2
+00:04:18.939 --> 00:04:21.120
+see exactly which check failed and why.
+
+b09c093e-8589-4f6f-bb3c-b81a5be13566-0
+00:04:21.640 --> 00:04:26.720
+4 non PO invoices The system follows the
+standard approval workflow.
+
+b5cf264e-ab34-4330-baf5-827a3b93d842-0
+00:04:27.120 --> 00:04:31.746
+The routing agent determines the right
+approver based on vendor rules,
+
+b5cf264e-ab34-4330-baf5-827a3b93d842-1
+00:04:31.746 --> 00:04:35.264
+invoice amount,
+and internal logic using methods like
+
+b5cf264e-ab34-4330-baf5-827a3b93d842-2
+00:04:35.264 --> 00:04:38.653
+invoice name matching, e-mail,
+CC or to recipients,
+
+b5cf264e-ab34-4330-baf5-827a3b93d842-3
+00:04:38.653 --> 00:04:41.519
+sender association or SAP workflow
+history.
+
+54ffae0e-b0b9-4993-a868-81253735cbb4-0
+00:04:41.920 --> 00:04:46.128
+The invoice is then sent to the
+designated approver who can review the
+
+54ffae0e-b0b9-4993-a868-81253735cbb4-1
+00:04:46.128 --> 00:04:50.811
+details approved to move it forward to
+staging or reject it back to ESO with a
+
+54ffae0e-b0b9-4993-a868-81253735cbb4-2
+00:04:50.811 --> 00:04:51.760
+required reason.
+
+78a17427-bd0f-4d86-9590-8a87ed2433e0-0
+00:04:52.160 --> 00:04:56.160
+Once approved,
+the invoice is staged for SAP posting.
+
+48d52630-ba3a-4e4a-bf3c-bbe0c42529be-0
+00:04:56.440 --> 00:04:57.800
+Completing the pipeline.
+
+450217fd-c02f-4325-a673-5d385a88e166-0
+00:04:58.200 --> 00:05:03.000
+Below the pipeline you see the invoice
+card for each extracted invoice.
+
+ee87a6f4-b593-4b46-aa35-ee586726f4be-0
+00:05:03.400 --> 00:05:08.140
+It shows the invoice number, vendor name,
+whether it's APO, invoice or non PO,
+
+ee87a6f4-b593-4b46-aa35-ee586726f4be-1
+00:05:08.140 --> 00:05:11.920
+the PO number if matched,
+the total amount and currency and an
+
+ee87a6f4-b593-4b46-aa35-ee586726f4be-2
+00:05:11.920 --> 00:05:13.480
+extraction confidence bar.
+
+293d3132-f954-4e52-bd44-11cd7cafa043-0
+00:05:13.720 --> 00:05:17.592
+Colour coded green for high,
+amber for medium and red for low
+
+293d3132-f954-4e52-bd44-11cd7cafa043-1
+00:05:17.592 --> 00:05:18.280
+confidence.
+
+328a26b9-9875-4d71-9b5a-a341da371aac-0
+00:05:18.720 --> 00:05:23.800
+You'll also see a progress summary like
+six of eight steps done awaiting approver.
+
+cfa31615-e2de-40e3-bad0-51d48c337550-0
+00:05:24.200 --> 00:05:28.120
+Clicking view invoice opens the full
+invoice detail modal.
+
+51c52fbf-3ec4-478b-b0c1-f7fc3ac41166-0
+00:05:28.520 --> 00:05:33.640
+On the left side you see the original PDF
+or scanned image of the invoice.
+
+22510622-6f9e-4967-b5ba-7b972dc8f7ec-0
+00:05:34.080 --> 00:05:37.000
+You can page through multi page documents.
+
+49298f92-f25b-444c-b8b8-42e9d1400846-0
+00:05:37.440 --> 00:05:42.717
+On the right there are tabs Preview and
+Details showing the rendered image and
+
+49298f92-f25b-444c-b8b8-42e9d1400846-1
+00:05:42.717 --> 00:05:44.120
+all extracted fields.
+
+b6574082-de6c-44e8-a019-124896177b52-0
+00:05:44.520 --> 00:05:49.082
+There's also a View e-mail button that
+opens the original e-mail body so the AP
+
+b6574082-de6c-44e8-a019-124896177b52-1
+00:05:49.082 --> 00:05:53.760
+team can always refer back to the source
+message if they need additional context.
+
+5086c5e7-7663-4011-bd02-357dd18e93e1-0
+00:05:54.160 --> 00:05:57.471
+To summarise,
+the AP Processor tab gives our AP team
+
+5086c5e7-7663-4011-bd02-357dd18e93e1-1
+00:05:57.471 --> 00:06:00.720
+full visibility into every incoming
+invoice e-mail.
+
+e2553e42-82b3-44ab-9404-8c4334ce5bd5-0
+00:06:01.080 --> 00:06:05.400
+AI powered automation through a complete
+pipeline from intake to SAP staging.
+
+c83ce012-75cb-4678-825c-36c3d44cdf22-0
+00:06:05.720 --> 00:06:10.356
+Automated 3 way matching for PO invoices
+against live SAP data with touchless
+
+c83ce012-75cb-4678-825c-36c3d44cdf22-1
+00:06:10.356 --> 00:06:12.080
+processing for clean matches.
+
+2f0de328-e984-4a2b-80f8-a54fa7230a0c-0
+00:06:12.360 --> 00:06:15.640
+Standard routing and approval workflows
+for non PO invoices.
+
+0a1711ef-9ab9-4bae-a026-9eb809792130-0
+00:06:15.920 --> 00:06:20.813
+Real time status tracking, smart routing,
+built in approval workflows,
+
+0a1711ef-9ab9-4bae-a026-9eb809792130-1
+00:06:20.813 --> 00:06:26.533
+proactive alerts and powerful search and
+filtering to manage thousands of invoices
+
+0a1711ef-9ab9-4bae-a026-9eb809792130-2
+00:06:26.533 --> 00:06:27.360
+efficiently.
+
+46323e7b-8029-48e3-8183-03a13a29b57c-0
+00:06:28.560 --> 00:06:30.680
+This is the My Approvals tab.
+
+1172d05c-b288-4e31-9470-d6cfbcd942d7-0
+00:06:31.080 --> 00:06:35.040
+Here you can see all the invoices
+assigned to you by the admin team.
+
+91b0d6b7-9767-4547-9105-43f7ccec9583-0
+00:06:35.440 --> 00:06:39.640
+The invoices are organised into four tabs,
+Pending, approved,
+
+91b0d6b7-9767-4547-9105-43f7ccec9583-1
+00:06:39.640 --> 00:06:44.044
+rejected and reassigned,
+so you always have a clearview of where
+
+91b0d6b7-9767-4547-9105-43f7ccec9583-2
+00:06:44.044 --> 00:06:45.399
+each invoice stands.
+
+3162557e-6e97-4025-b07f-9e4946b4fbca-0
+00:06:45.840 --> 00:06:49.590
+At a glance you can also see how many are
+pending your review,
+
+3162557e-6e97-4025-b07f-9e4946b4fbca-1
+00:06:49.590 --> 00:06:53.520
+if any are overdue and the total value
+waiting for your decision.
+
+20be6623-5a79-43e3-9775-c1d6c7d2c072-0
+00:06:53.960 --> 00:06:59.560
+Each invoice card shows the vendor amount,
+confidence score and how it was routed.
+
+7ae5e1c7-c455-4b33-8b46-343a507bc703-0
+00:06:59.960 --> 00:07:05.234
+Clicking view opens the full detail,
+the actual PDF on the left and on the
+
+7ae5e1c7-c455-4b33-8b46-343a507bc703-1
+00:07:05.234 --> 00:07:09.946
+right the Approval flow,
+9 AI validation cheques and the extracted
+
+7ae5e1c7-c455-4b33-8b46-343a507bc703-2
+00:07:09.946 --> 00:07:10.720
+line items.
+
+396e146b-084f-4e67-96a5-fc3a6ff9f15a-0
+00:07:11.120 --> 00:07:16.216
+To approve, you click Approve and post,
+Enter the SAP posting fields,
+
+396e146b-084f-4e67-96a5-fc3a6ff9f15a-1
+00:07:16.216 --> 00:07:20.440
+company code, GL Account,
+cost centre and internal order.
+
+fa2c09d3-0f7e-4167-a0fd-0caa74ff443d-0
+00:07:20.760 --> 00:07:22.880
+Add an optional note and confirm.
+
+6633cdf5-a11f-47c6-8d9f-0009b0590240-0
+00:07:23.320 --> 00:07:28.440
+The invoice is then staged for SAP
+posting and the decision is fully logged.
+
+c19143d2-a371-48ab-b2fc-f73d453dc32a-0
+00:07:28.840 --> 00:07:33.068
+If something looks wrong,
+you click Return to ESO with the required
+
+c19143d2-a371-48ab-b2fc-f73d453dc32a-1
+00:07:33.068 --> 00:07:36.240
+reason like duplicate invoice or
+incorrect amount.
+
+5500ff3c-4fa8-4451-913e-e9017b193c3c-0
+00:07:36.640 --> 00:07:40.200
+The AP team gets notified and picks it up
+from there.
+
+f36faa1d-02b9-4da5-b192-beb242b48ce3-0
+00:07:40.600 --> 00:07:43.150
+If the invoice was routed to the wrong
+person,
+
+f36faa1d-02b9-4da5-b192-beb242b48ce3-1
+00:07:43.150 --> 00:07:46.080
+you can reassign it to another employee
+in one click.
+
+33eb17c9-f67b-46af-baf7-1bd5c0a58f75-0
+00:07:46.360 --> 00:07:48.120
+No admin involvement needed.
+
+81f963be-4f0e-4fbe-bb45-99c752b76299-0
+00:07:48.480 --> 00:07:54.138
+Every action, approve, reject,
+or reassign is recorded with who did it,
+
+81f963be-4f0e-4fbe-bb45-99c752b76299-1
+00:07:54.138 --> 00:07:55.160
+when and why.
+
+dd789f21-8584-47a2-b9f5-18626a4ac15c-0
+00:07:55.600 --> 00:07:57.320
+This is the human in the loop layer.
+
+961227fe-e957-47d5-9467-1cf3fbedac00-0
+00:07:57.840 --> 00:08:01.462
+AI handles intake, extraction, validation,
+and routing,
+
+961227fe-e957-47d5-9467-1cf3fbedac00-1
+00:08:01.462 --> 00:08:06.248
+but final approval stays with the right
+person with full context at their
+
+961227fe-e957-47d5-9467-1cf3fbedac00-2
+00:08:06.248 --> 00:08:06.960
+fingertips.
+
+36b175e1-475e-427b-8657-df68b3a4af30-0
+00:08:08.640 --> 00:08:12.412
+This is the Admin tab,
+the full workflow view for AP
+
+36b175e1-475e-427b-8657-df68b3a4af30-1
+00:08:12.412 --> 00:08:13.480
+administrators.
+
+65cf8c27-7519-4217-9005-40d29a316f78-0
+00:08:13.880 --> 00:08:17.506
+It shows all assignments, approvals,
+rejections,
+
+65cf8c27-7519-4217-9005-40d29a316f78-1
+00:08:17.506 --> 00:08:19.800
+and decisions across all users.
+
+c85a2c95-475b-4b71-85c3-41a048d0830a-0
+00:08:20.200 --> 00:08:24.800
+At the top seven KPI cards show real time
+pipeline health.
+
+9ef5afbb-690c-4c50-809e-92e2952b8203-0
+00:08:25.280 --> 00:08:29.280
+Total invoices shows every invoice
+currently in the pipeline.
+
+2401da5d-13e1-4ce7-b235-b40636c16a92-0
+00:08:29.680 --> 00:08:32.960
+Routed shows how many have an approver
+assigned.
+
+3d26b8ca-918b-4abc-b88c-95ca10b7bd0d-0
+00:08:33.360 --> 00:08:36.680
+Not routed shows invoices still awaiting
+routing.
+
+50ede796-c94b-4723-bc55-9cc0f5841655-0
+00:08:37.160 --> 00:08:41.040
+Approved shows invoices sent to staged
+return.
+
+e0a4f4e7-eb48-4ec8-be3b-e3d9aa15d0f1-0
+00:08:41.040 --> 00:08:45.520
+Shows invoices sent back to the ESO team
+Manual queue.
+
+cbc0612a-55d5-48a1-88c0-a3d45ec07d15-0
+00:08:45.520 --> 00:08:50.320
+Shows invoices needing manual approver
+assignment and needs review.
+
+96f698f1-2f9c-44cc-87e4-dfae3de118c3-0
+00:08:50.320 --> 00:08:54.280
+Shows invoices that failed validation or
+have low confidence.
+
+1c869566-b7df-4afe-ab43-e1840d2dae9c-0
+00:08:54.720 --> 00:09:00.310
+Each KPI is clickable and philtres the
+view below the view Switcher gives 6
+
+1c869566-b7df-4afe-ab43-e1840d2dae9c-1
+00:09:00.310 --> 00:09:01.120
+focus cues.
+
+8ce6b761-07de-4e91-92d2-f95051ef82d8-0
+00:09:01.520 --> 00:09:06.219
+Invoices decided,
+flagged duplicates return to ESO,
+
+8ce6b761-07de-4e91-92d2-f95051ef82d8-1
+00:09:06.219 --> 00:09:11.280
+staged needs review and all counts update
+in real time.
+
+a2d848b2-3dd2-451b-9831-a07a2f76db86-0
+00:09:11.720 --> 00:09:15.521
+In the invoices view,
+Philtres let you toggle between all
+
+a2d848b2-3dd2-451b-9831-a07a2f76db86-1
+00:09:15.521 --> 00:09:19.650
+routed and not routed,
+plus a routing method drop down showing
+
+a2d848b2-3dd2-451b-9831-a07a2f76db86-2
+00:09:19.650 --> 00:09:23.910
+how each invoice was routed,
+whether by attention to e-mail, CC,
+
+a2d848b2-3dd2-451b-9831-a07a2f76db86-3
+00:09:23.910 --> 00:09:28.040
+e-mail to e-mail sender,
+riches user and SAP workflow history.
+
+f693020d-3696-4bc7-9cb6-4d1ff04ed1e2-0
+00:09:28.440 --> 00:09:32.176
+The table shows vendor invoice number,
+amount, confidence,
+
+f693020d-3696-4bc7-9cb6-4d1ff04ed1e2-1
+00:09:32.176 --> 00:09:35.723
+who it's routed to with their avatar and
+e-mail status,
+
+f693020d-3696-4bc7-9cb6-4d1ff04ed1e2-2
+00:09:35.723 --> 00:09:40.980
+routing method with colour coded badges,
+due date with overdue warnings in red and
+
+f693020d-3696-4bc7-9cb6-4d1ff04ed1e2-3
+00:09:40.980 --> 00:09:42.120
+a reassign button.
+
+75a4afbb-bded-45e0-830e-ec117c08c957-0
+00:09:42.520 --> 00:09:45.800
+Clicking any row opens the full invoice
+detail.
+
+5ae20b5b-db56-4a01-9b19-406c3b9f335e-0
+00:09:46.200 --> 00:09:49.798
+On the left,
+the original scanned PDF is displayed
+
+5ae20b5b-db56-4a01-9b19-406c3b9f335e-1
+00:09:49.798 --> 00:09:51.280
+with page navigation.
+
+9c007424-6758-4081-9dcf-27552b2f1bae-0
+00:09:51.680 --> 00:09:56.278
+On the right,
+three tabs preview Details and Decision
+
+9c007424-6758-4081-9dcf-27552b2f1bae-1
+00:09:56.278 --> 00:09:56.960
+History.
+
+c4d4d149-d23e-435c-992b-a033eb78e9e3-0
+00:09:57.320 --> 00:10:01.707
+The header shows the amount,
+confidence score, and due date status,
+
+c4d4d149-d23e-435c-992b-a033eb78e9e3-1
+00:10:01.707 --> 00:10:03.320
+including overdue alerts.
+
+8bc3539f-1c74-41ec-95d5-0370dc092ef9-0
+00:10:03.720 --> 00:10:06.860
+Below that,
+the suggested approver and the routing
+
+8bc3539f-1c74-41ec-95d5-0370dc092ef9-1
+00:10:06.860 --> 00:10:08.400
+method used to find them.
+
+993cd4ae-b678-44e3-ab7b-1fee097f93b1-0
+00:10:08.880 --> 00:10:12.798
+The approval flow shows the chain of
+approvers needed, who they are,
+
+993cd4ae-b678-44e3-ab7b-1fee097f93b1-1
+00:10:12.798 --> 00:10:16.318
+how they were matched,
+and whether they're pending, approved,
+
+993cd4ae-b678-44e3-ab7b-1fee097f93b1-2
+00:10:16.318 --> 00:10:17.000
+or rejected.
+
+5b39f26a-29a8-4bcc-ac27-32aeb567f250-0
+00:10:17.400 --> 00:10:20.174
+Below that,
+validation cheques list every data
+
+5b39f26a-29a8-4bcc-ac27-32aeb567f250-1
+00:10:20.174 --> 00:10:24.484
+quality check run on this invoice,
+with green cheques for past items and
+
+5b39f26a-29a8-4bcc-ac27-32aeb567f250-2
+00:10:24.484 --> 00:10:27.200
+amber warnings for issues like overdue
+dates.
+
+d483227b-bba2-49e2-bd08-1efa8158b74d-0
+00:10:27.640 --> 00:10:31.066
+At the bottom,
+3 action buttons Approve and Post to send
+
+d483227b-bba2-49e2-bd08-1efa8158b74d-1
+00:10:31.066 --> 00:10:34.072
+it to Staged,
+Reassign to route it to a different
+
+d483227b-bba2-49e2-bd08-1efa8158b74d-2
+00:10:34.072 --> 00:10:37.920
+approver and return to ESO to send it
+back for manual handling.
+
+7993bcfe-583c-4fe2-9b86-bf790b84f7f5-0
+00:10:38.360 --> 00:10:43.223
+This gives the admin full end to end
+control from a single screen switching to
+
+7993bcfe-583c-4fe2-9b86-bf790b84f7f5-1
+00:10:43.223 --> 00:10:44.640
+the needs review queue.
+
+f1f9eb42-c553-44a1-98f1-b8f831361f8c-0
+00:10:44.880 --> 00:10:49.515
+A help banner explains these are invoices
+where validation failed,
+
+f1f9eb42-c553-44a1-98f1-b8f831361f8c-1
+00:10:49.515 --> 00:10:53.320
+confidence is below 85% or an SLA breach
+was detected.
+
+f0e48f90-a9a1-4979-a108-caaaf6ed229f-0
+00:10:53.680 --> 00:10:58.284
+The table has sortable columns for Amount,
+confidence and due date,
+
+f0e48f90-a9a1-4979-a108-caaaf6ed229f-1
+00:10:58.284 --> 00:11:03.160
+letting admins prioritise by dollar value,
+confidence level or urgency.
+
+6e9b4828-d99d-45c8-98c0-0a4efe4d7e8c-0
+00:11:03.560 --> 00:11:08.179
+Each row shows the suggested approver and
+routing method with an assign button to
+
+6e9b4828-d99d-45c8-98c0-0a4efe4d7e8c-1
+00:11:08.179 --> 00:11:10.320
+route the invoice to the right person.
+
+f75b9156-f6d9-490d-aa89-f5c7f50d8e19-0
+00:11:10.720 --> 00:11:14.101
+In summary,
+the Admin tab gives complete end to end
+
+f75b9156-f6d9-490d-aa89-f5c7f50d8e19-1
+00:11:14.101 --> 00:11:18.524
+visibility from the KPI overview,
+to filtering and searching across
+
+f75b9156-f6d9-490d-aa89-f5c7f50d8e19-2
+00:11:18.524 --> 00:11:22.621
+thousands of invoices,
+to clicking into any invoice to see the
+
+f75b9156-f6d9-490d-aa89-f5c7f50d8e19-3
+00:11:22.621 --> 00:11:27.433
+original document, extraction results,
+validation cheques, approval flow,
+
+f75b9156-f6d9-490d-aa89-f5c7f50d8e19-4
+00:11:27.433 --> 00:11:29.840
+and taking action all from one place.
